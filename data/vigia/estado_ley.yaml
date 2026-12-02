@@ -1,5 +1,5 @@
 # Lo escribe scripts/actualizar_ley.py (ADR 0036): última consulta de las fuentes y claves de los hitos cargados solos.
-consultado: '2026-12-01'
+consultado: '2026-12-02'
 avisados:
 - 0076c5361aa8aeb8
 - 0185f6b113b91108
@@ -7,6 +7,7 @@ avisados:
 - 01eeb44e9ece7c9f
 - 0372148b9f0bd2a4
 - 03ba480e5ce41c3c
+- 046c28bfacc99ef3
 - 055b1f65a8b59645
 - 05ee6e67c519f1f8
 - 06afddb7b4d77cae
@@ -60,6 +61,7 @@ avisados:
 - 21964aa1d4ab201f
 - 221a3b7762bf41df
 - 224dd4a918c8645a
+- 236a7714a61ccf60
 - 240d41c9048db58c
 - 245c63db3d6ba271
 - 248ff08cd27ba0e8
@@ -101,6 +103,7 @@ avisados:
 - 36ece9d364a9bbf1
 - 37313b98c619e25a
 - 375e26c506ea6e8d
+- 381d2e244d570cb4
 - 382064402ba4c311
 - 38ba3dd853344702
 - 390fa9f759b69a89
@@ -214,6 +217,7 @@ avisados:
 - 6af891c7704714da
 - 6b34a89e8f8cac9d
 - 6d1a9e453cba7bf6
+- 6d84dcb3b5f45bef
 - 6d9608de2e2b57ca
 - 6e68bed6241cadc8
 - 6ee6e18d9127ebd3
@@ -227,6 +231,7 @@ avisados:
 - 718d0a85305ac6aa
 - 71e036f12f786fc2
 - 7281f06bdc84f344
+- 738643b52e8db5ca
 - 73a2a75def0e8e3d
 - 74be7093b4cc3476
 - 750e39eb551bf7ab
@@ -283,6 +288,7 @@ avisados:
 - 869e1f46d6ba69e7
 - 86fd76093e2854d2
 - 87aafd352cfb8f11
+- 882457751b0b0302
 - 8860304ae00679ab
 - 88c688c6736b8672
 - 899d38580193e58f
@@ -292,6 +298,7 @@ avisados:
 - 8bd73b0ad9bf1bd6
 - 8c2ea8d3a037c89e
 - 8c62231e1f991aa4
+- 8d75effea62182f0
 - 8df27239ea9e3d06
 - 8e57789f2776faed
 - 8e5cd9c5dc10179e
@@ -319,6 +326,7 @@ avisados:
 - 9a51d8b1f68b1f18
 - 9a8b425acb562257
 - 9bc66729c9e31239
+- 9c052e7bf9acf952
 - 9c830cd2b576a3fc
 - 9e15e48b81e62ff2
 - 9e17dfcb815518cf
@@ -356,6 +364,7 @@ avisados:
 - ac1cfab0450c023c
 - ac4decc701348dae
 - ac94c3b2095cd762
+- ac9be6d3f498c5f0
 - ad2e7d1f46b54d97
 - ad452331580fa11e
 - ad46b0b17ebf9380
@@ -374,6 +383,7 @@ avisados:
 - b459824ad39f1553
 - b46954875aa05220
 - b48030905a487e7b
+- b4daa4b17de41ef3
 - b5335ac58631a3a3
 - b548d0a1f74a46e8
 - b5af0a5cedf1ca92
@@ -384,6 +394,7 @@ avisados:
 - b8a74cdfa6c5d9ca
 - b8f0324808e5a64a
 - b902aaff7939a8f9
+- b9ad1ad58c1e8676
 - ba102867733f5e3a
 - ba9b89f55432e6ea
 - bb419b86ba985f94
@@ -412,6 +423,7 @@ avisados:
 - c746f72c1aaf34f2
 - c77aaf8c3ba63113
 - c8a789907501c023
+- c9335720d49c684c
 - c951505af1c5accb
 - c966499bef3d7c4e
 - c98d1d8ebf430477
@@ -437,6 +449,7 @@ avisados:
 - cdd58baf2ce2a747
 - ce6ad030648ee08d
 - cf2e066cd9b0ddb1
+- cf6a8a9938453679
 - cffb86dcb5fcb440
 - d14197b648969bc6
 - d1698a8b5bdba13b
@@ -493,7 +506,9 @@ avisados:
 - eceb40ac73ead078
 - ed0d1f662e5d30e3
 - edab49d9b2b5cb7d
+- edad393694fb7b05
 - ef31c5f0638e681f
+- f06a1bbfbb30b439
 - f108268cb12dd38d
 - f151014f32481c4c
 - f175ca4466b0bbb6
