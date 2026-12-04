@@ -1,5 +1,5 @@
 # Lo escribe scripts/actualizar_ley.py (ADR 0036): última consulta de las fuentes y claves de los hitos cargados solos.
-consultado: '2026-12-03'
+consultado: '2026-12-04'
 avisados:
 - 0076c5361aa8aeb8
 - 0185f6b113b91108
@@ -13,6 +13,7 @@ avisados:
 - 06afddb7b4d77cae
 - 075235ede45387ef
 - 07e1413e84f28fbf
+- 091c081de1df2dde
 - 0964c18761ba720b
 - 0a1c0c8c02c4f140
 - 0a8fc88be7f5cd5a
@@ -45,6 +46,8 @@ avisados:
 - 1adae28908cf9682
 - 1b122a1e9a78b8a9
 - 1b2cdbbe17ba08ca
+- 1bafe5d21579ce09
+- 1c1ca254979fa1bb
 - 1c1d5bfc823dfd74
 - 1ca023c2fa64cde0
 - 1e14178ff167d173
@@ -67,6 +70,7 @@ avisados:
 - 245c63db3d6ba271
 - 248ff08cd27ba0e8
 - 256ee82f4df9343b
+- 25bf771d2b2447e2
 - 2651858901521fbc
 - 26c2aa83430b3b60
 - 26dd4fd7bf40fbd6
@@ -83,7 +87,9 @@ avisados:
 - 2a5daf8f7917dea8
 - 2b1209c1532d25d7
 - 2b268db32de7de9e
+- 2b84064638b3b5be
 - 2be81d206171c650
+- 2bfe392a3adc3c83
 - 2c5271bae1a4ae9c
 - 2d04086f43ecab6b
 - 2f6c40d1e949eb0f
@@ -95,6 +101,7 @@ avisados:
 - 3141f65897548c6c
 - 314e2faa7bc1de30
 - 315351f64c18d292
+- 3278317f0725b3db
 - 33a6c54072078056
 - 33bca4f30e1ce473
 - 345b7fa6787f8898
@@ -136,11 +143,13 @@ avisados:
 - 459c308e22b830b1
 - 45d68f5dcaa28fc8
 - 45f73b99e7bf4de5
+- 4631d27dc8cb0d40
 - 465f845cd8f2d3ed
 - 467d7bb4e9bd42f6
 - 4696d1f482f93d05
 - 46c57bf860059ecb
 - 46cebe54dcc43c62
+- 46e2802f1cbf441e
 - 479c94fecdc76f76
 - 47acdd7564403991
 - 4844a05a2376e55d
@@ -155,10 +164,12 @@ avisados:
 - 4be225ae8a8c5078
 - 4bf14bee6e316ad4
 - 4bf9b4c1a55834b1
+- 4ccfeeda2b894edd
 - 4dc787234a63a3e8
 - 4e7255d3fc4c0ece
 - 4ef391a8aae24159
 - 4eff227f0670112e
+- 4f87247f4be14d98
 - 4fef6739e7218c05
 - 518248ead7e59545
 - 51a07a516f5896cd
@@ -214,6 +225,7 @@ avisados:
 - 677533f3beafd672
 - 67acd5c78706627a
 - 67e59faff5d7d630
+- 682a5e673fdb16b8
 - 6849d49d48056982
 - 68ab072d411e1848
 - 6935e1cbd3cdf416
@@ -271,6 +283,7 @@ avisados:
 - 7ebba4ee0fc2eea8
 - 7f49575b028609e2
 - 7f98ea13e5d6e4a9
+- 7f9a27b65eb2e275
 - 7fb19142bd2b9fd1
 - 7fb711d23090f9d6
 - 8030b37b46e22051
@@ -362,6 +375,7 @@ avisados:
 - aa042009055789b0
 - aa886ed3be4bebfe
 - aa9312116ba5e287
+- aaaa9259a26835c7
 - ab4b5f4196335b73
 - abb5585f366f193f
 - abdf0529573d8ceb
@@ -408,6 +422,7 @@ avisados:
 - bbd4145403dce92c
 - bca6d62ca5d47c89
 - bd9b11d3cc39b035
+- be03b5fc86635145
 - be115775249fa89a
 - bfa04011ecde618a
 - c028753f5c0ad202
@@ -419,6 +434,7 @@ avisados:
 - c1c8d81a84306e79
 - c1f838355bc7ed96
 - c276a6dcbbe45102
+- c2f6d797080957cc
 - c3f657edc8b1fc55
 - c456b8ee1d490ea3
 - c486d7bd26e9927d
@@ -466,6 +482,7 @@ avisados:
 - d4e68f3a9714f745
 - d5468609a0daa813
 - d56f9e9cddfb66ef
+- d5c2114b1a218e1a
 - d5e4646fddb236da
 - d6c1b41b63e79ed0
 - d71fa5abe6dbe691
@@ -477,6 +494,7 @@ avisados:
 - dae4a8cdcb4a63f8
 - daf57e51749b5946
 - db8b7c2ffdd1f20b
+- dcb79051de60e4ec
 - dcb85a89f22ad575
 - dccc4c7b5dfb429c
 - dd2d04bc00ec6ae8
