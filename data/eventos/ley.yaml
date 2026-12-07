@@ -335,13 +335,76 @@
     - {medio: "El Destape", titulo: "La Justicia a favor de Milei: revisarán la cautelar sobre Financiamiento Universitario", url: "https://www.eldestapeweb.com/politica/justicia-favor-milei-revisaran-cautelar-financiamiento-universitario-2026102013334", fecha: "2026-10-20"}
     - {medio: "Ámbito", titulo: "Diego Santilli busca frenar las multas por el financiamiento universitario y cuestiona la sanción judicial", url: "https://www.ambito.com/politica/diego-santilli-busca-frenar-las-multas-el-financiamiento-universitario-y-cuestiona-la-sancion-judicial-n6335870", fecha: "2026-10-20"}
 
-- id: estado-ley-27795-octubre-2026
-  fecha: "2026-10-20"
+- id: presupuesto-2027-dictamen-diputados
+  fecha: "2026-11-17"
+  tipo: legislativo
+  ejes: [ley]
+  titulo: "Presupuesto 2027: la comisión de Diputados firma el dictamen de mayoría, sin cambios en los fondos para universidades"
+  tipo_fuente: secundaria
+  documento: "A24, 17-nov-2026"
+  url: https://www.a24.com/politica/presupuesto-2027-el-oficialismo-consiguio-dictamen-mayoria-diputados-el-respaldo-bloques-aliados-n1617489
+  consultado: 2026-12-07
+  nota: "27 firmas: 20 de La Libertad Avanza y 7 de otros bloques. Unión por la Patria presentó un dictamen de minoría. Según la cobertura, el proyecto prevé más de $ 7 billones para las universidades nacionales y el CIN pedía al menos $ 11 billones. Texto del dictamen: pendiente."
+  noticias:
+    - {medio: "A24", titulo: "Presupuesto 2027: el oficialismo consiguió dictamen de mayoría en Diputados con el respaldo de bloques aliados", url: "https://www.a24.com/politica/presupuesto-2027-el-oficialismo-consiguio-dictamen-mayoria-diputados-el-respaldo-bloques-aliados-n1617489", fecha: "2026-11-17"}
+    - {medio: "Canal 26", titulo: "Presupuesto 2027: el Gobierno consiguió dictamen con 27 firmas y Diputados lo debatirá el 25 de noviembre", url: "https://www.canal26.com/politica/2026/11/17/presupuesto-2027-el-gobierno-consiguio-dictamen-con-27-firmas-y-diputados-lo-debatira-el-25-de-noviembre/", fecha: "2026-11-17"}
+    - {medio: "El Destape", titulo: "La Libertad Avanza logró dictamen para debatir el Presupuesto 2027 e insistió con el desfinanciamiento universitario", url: "https://www.eldestapeweb.com/politica/ajuste-universitario-recortes-libertad-avanza-consiguio-dictamen-presupuesto-2027-apoyo-aliados-20261117182649", fecha: "2026-11-17"}
+
+- id: ley-27795-dictamen-fiscal
+  fecha: "2026-11-24"
+  tipo: dictamen
+  ejes: [ley]
+  titulo: "El fiscal general ante la Cámara dictamina que la suspensión de la ley por el Decreto 759/2025 es inconstitucional"
+  tipo_fuente: primaria
+  documento: "Fiscalía General ante la Cámara Contencioso Administrativo Federal, dictamen 6102/2026, expte. CAF 39475/2025, del 24-nov-2026. Copia publicada por Diario Río Negro"
+  url: https://www.rionegro.com.ar/wp-content/uploads/2026/11/EXPTE-CIN-C-PEN-CAF-39475-2025.pdf
+  pagina: 45
+  consultado: 2026-12-07
+  nota: "Es la opinión del Ministerio Público Fiscal, no un fallo: decide la Sala III, donde tramita la apelación del Gobierno. Concluye que el decreto, art. 1, en cuanto promulgó la ley «sin perjuicio de lo dispuesto por el artículo 5° de la Ley N° 24.629», «es inconstitucional»."
+  noticias:
+    - {medio: "Palabras del Derecho", titulo: "Financiamiento Universitario: la Fiscalía de Cámara dictaminó que es inconstitucional el decreto que suspendió la ley", url: "https://www.palabrasdelderecho.com.ar/articulo/7118/Financiamiento-Universitario-la-Fiscalia-de-Camara-dictamino-que-es-inconstitucional-el-decreto-que-suspendio-la-ley", fecha: "2026-11-24"}
+    - {medio: "El Destape", titulo: "Financiamiento universitario: la Fiscalía de Cámara dictaminó que el decreto que suspendió la ley es inconstitucional", url: "https://www.eldestapeweb.com/politica/financiamiento-universitario-fiscalia-camara-dictamino-decreto-suspendio-ley-inconstitucional-20261124195154", fecha: "2026-11-24"}
+    - {medio: "Ámbito", titulo: "Universidades: el fiscal general pidió confirmar el fallo que obliga al Gobierno a aplicar la ley de financiamiento", url: "https://www.ambito.com/politica/universidades-el-fiscal-general-pidio-confirmar-el-fallo-que-obliga-al-gobierno-aplicar-la-ley-financiamiento-n6349147", fecha: "2026-11-25"}
+
+- id: presupuesto-2027-media-sancion
+  fecha: "2026-11-27"
+  tipo: legislativo
+  ejes: [ley]
+  titulo: "Diputados da media sanción al Presupuesto 2027 y fija $ 11 billones para las universidades; el proyecto del Gobierno preveía $ 7,35 billones"
+  tipo_fuente: secundaria
+  documento: "Perfil, 27-nov-2026"
+  url: https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR
+  consultado: 2026-12-07
+  nota: "En general: 137 votos afirmativos, 111 negativos y 3 abstenciones. Capítulo del oficialismo con los fondos universitarios: rechazado, 121 a 130. Texto de la oposición: 138 afirmativos, 109 negativos y 4 abstenciones; algunos medios informan 136 a 111 después de rectificaciones. Acta oficial: pendiente. Posición del Gobierno: el bloque oficialista sostuvo que el cambio «rompe con el equilibrio fiscal» y, el 30-nov, el presidente no descartó vetarlo: «vamos a mantener a rajatabla, con todos los mecanismos que la ley permite, el equilibrio fiscal» (Infobae)."
+  noticias:
+    - {medio: "Perfil", titulo: "El oficialismo consiguió aprobar el Presupuesto 2027 en Diputados, pero perdió un artículo clave vinculado a las universidades", url: "https://www.perfil.com/politica/el-oficialismo-consiguio-aprobar-el-presupuesto-2027-en-diputados-pero-perdio-un-articulo-clave-vinculado-a-las-universidades-aMsXP9X6HTdR", fecha: "2026-11-27"}
+    - {medio: "Forbes Argentina", titulo: "Presupuesto 2027: el Gobierno logró la media sanción con cambios en el financiamiento universitario", url: "https://www.forbesargentina.com/today/presupuesto-2027-gobierno-logro-media-sancion-cambios-financiamiento-universitario-n103422", fecha: "2026-11-27"}
+    - {medio: "La Derecha Diario", titulo: "Milei consiguió la media sanción del Presupuesto 2027 y ratificó el rumbo económico del Gobierno", url: "https://derechadiario.com.ar/politica/milei-consiguio-media-sancion-presupuesto-2027-ratifico-rumbo-economico-gobierno", fecha: "2026-11-27"}
+    - {medio: "Infobae", titulo: "Milei no descartó vetar el financiamiento universitario en el Presupuesto 2027: \"Vamos a mantener a rajatabla el equilibrio fiscal\"", url: "https://www.infobae.com/politica/2026/11/30/milei-no-descarto-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-mantener-a-rajatabla-el-equilibrio-fiscal/", fecha: "2026-11-30"}
+    - {medio: "La Nación", titulo: "Milei dijo que podría vetar el financiamiento universitario en el Presupuesto 2027: \"Vamos a mantener a rajatabla el equilibrio fiscal\"", url: "https://www.lanacion.com.ar/politica/milei-dijo-que-podria-vetar-el-financiamiento-universitario-en-el-presupuesto-2027-vamos-a-respetar-nid30112026/", fecha: "2026-11-30"}
+
+- id: presupuesto-2027-senado-posterga
+  fecha: "2026-12-03"
+  tipo: legislativo
+  ejes: [ley]
+  titulo: "El Senado posterga el dictamen del Presupuesto 2027 mientras el oficialismo negocia los fondos para universidades"
+  tipo_fuente: secundaria
+  documento: "Infobae, 3-dic-2026"
+  url: https://www.infobae.com/politica/2026/12/03/el-senado-postergo-el-dictamen-del-presupuesto-2027-y-el-oficialismo-negocia-recortar-los-fondos-para-las-universidades/
+  consultado: 2026-12-07
+  nota: "Argumento del Gobierno (secretario de Hacienda): el proyecto original tenía un superávit financiero del 0,2 % del PBI y, con los cambios de Diputados, pasaría a un déficit del 0,6 %. Según la cobertura, el dictamen se espera para el 10-dic y la sesión, para el 17-dic; si el Senado cambia el texto, vuelve a Diputados."
+  noticias:
+    - {medio: "Infobae", titulo: "El Senado postergó el dictamen del Presupuesto 2027 y el oficialismo negocia recortar los fondos para las universidades", url: "https://www.infobae.com/politica/2026/12/03/el-senado-postergo-el-dictamen-del-presupuesto-2027-y-el-oficialismo-negocia-recortar-los-fondos-para-las-universidades/", fecha: "2026-12-03"}
+    - {medio: "Ámbito", titulo: "Senado: por el financiamiento universitario, se demora el dictamen del Presupuesto 2027", url: "https://www.ambito.com/politica/senado-el-financiamiento-universitario-se-demora-el-dictamen-del-presupuesto-2027-n6352190", fecha: "2026-12-03"}
+    - {medio: "MDZ", titulo: "Presupuesto 2027: Patricia Bullrich postergó el dictamen y quiere negociar con las universidades", url: "https://www.mdzol.com/politica/2026/12/3/presupuesto-2027-patricia-bullrich-postergo-el-dictamen-y-quiere-negociar-con-las-universidades-1999804.html", fecha: "2026-12-03"}
+
+- id: estado-ley-27795-diciembre-2026
+  fecha: "2026-12-07"
   tipo: estado
   ejes: [ley]
-  titulo: "Hoy: la Cámara revisará si sigue vigente la cautelar sobre salarios y becas; también tiene pendientes las apelaciones de la sentencia de fondo y de la intimación"
+  titulo: "Hoy: el Senado debe definir los fondos universitarios del Presupuesto 2027; no se encontró una resolución de la Cámara sobre la sentencia que ordenó aplicar la ley"
   tipo_fuente: secundaria
-  documento: "Elaboración propia a partir de los eventos anteriores"
-  url: https://www.infobae.com/politica/2026/10/20/fallo-clave-para-el-gobierno-la-justicia-puso-en-revision-la-cautelar-sobre-financiamiento-universitario/
-  consultado: 2026-10-20
-  nota: "Última resolución conocida al día de la consulta: la de la Sala III del 20-oct-2026 (cobertura de prensa; el texto todavía no se publicó)."
+  documento: "La Capital, 6-dic-2026, y elaboración propia a partir de los eventos anteriores"
+  url: https://www.lacapital.com.ar/politica/semana-decisiva-el-senado-el-presupuesto-2027-el-financiamiento-universitario-el-centro-la-negociacion-n10296071.html
+  consultado: 2026-12-07
+  nota: "Presupuesto: dictamen previsto para el 10-dic y sesión para el 17-dic, según La Capital. Causa judicial: al 7-dic-2026 se buscó en la web y en Class Actions Argentina una resolución de la Sala III posterior al 20-oct-2026 y no se encontró; el último acto conocido es el dictamen fiscal del 24-nov-2026."

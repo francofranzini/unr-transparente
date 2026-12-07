@@ -32,7 +32,9 @@
   metodo: enlaces
   bloque: tr
   patron: "/votaciones/detalleActa/\\d+"
-  filtro: "27\\.795|financiamiento\\s+(de\\s+la\\s+educaci[oó]n\\s+)?universitari"
+  # Presupuesto 2027: solo la votación en general y la que incluye el art. 11 (universidades, según el texto de Diputados);
+  # se vota en muchas actas. Si cambia la numeración o para otro año, actualizar el filtro.
+  filtro: "27\\.795|financiamiento\\s+(de\\s+la\\s+educaci[oó]n\\s+)?universitari|presupuesto general.*\\b2027\\b.*(en general|\\bart\\. 11\\b)"
   carga: votacion
   ignorar: []
 

@@ -642,12 +642,14 @@ SELLOS_LEY = {
     "ley-27795-apelacion": ("Apelada", "Sentencia de fondo"),
     "ley-27795-multa": ("Multa diaria", "Jefatura de Gabinete"),
     "ley-27795-camara-vigencia-cautelar": ("Apelación concedida", "Vigencia de la cautelar"),
+    "ley-27795-dictamen-fiscal": ("Dictamen fiscal", "Suspensión inconstitucional · sin fallo de Cámara"),
 }
 
 
 # Actor de cada tipo de hecho de la ley: color y rótulo en la línea de tiempo y en el recorrido (ADR 0038).
 ACTORES_LEY = {"legislativo": ("congreso", "Congreso"), "norma": ("ejecutivo", "Poder Ejecutivo"),
-               "judicial": ("justicia", "Justicia"), "convenio": ("acuerdo", "Acuerdo"), "paritaria": ("acuerdo", "Acuerdo")}
+               "judicial": ("justicia", "Justicia"), "dictamen": ("justicia", "Justicia"),
+               "convenio": ("acuerdo", "Acuerdo"), "paritaria": ("acuerdo", "Acuerdo")}
 
 
 ESTADO_VIGIA_LEY = DIRECTORIO_DATOS / "vigia" / "estado_ley.yaml"

@@ -14,7 +14,7 @@ Se quiere que la sección de la ley se actualice sola, con la mayor veracidad po
 | Qué | Verificación | Cómo entra |
 |---|---|---|
 | Normas que InfoLEG vincula a la Ley 27.795 (`carga: norma`) | Registro oficial | Hito `primaria`, con número, dependencia, fecha y descripción tal como figuran |
-| Votaciones del Senado sobre la ley (`carga: votacion`) | Acta oficial | Hito `primaria`, con resultado, mayoría y votos del acta |
+| Votaciones del Senado sobre la ley y, desde dic-2026, sobre el Presupuesto 2027 (en general y art. 11, universidades) (`carga: votacion`) | Acta oficial | Hito `primaria`, con resultado, mayoría y votos del acta |
 | Notas de prensa (`carga: prensa`: feeds de sección y mapas de noticias de medios de líneas distintas) | Título leído de la página de la nota; nota de hasta 3 días después de un hito; coincide con las claves de ese hito y de ningún otro (`data/vigia/claves_ley.yaml`) | Se suma a «Cómo lo contaron»; nunca es la fuente del hecho |
 | Fecha de consulta de las fuentes | — | `data/vigia/estado_ley.yaml`, una vez por día |
 

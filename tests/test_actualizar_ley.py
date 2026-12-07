@@ -5,6 +5,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import pytest
 import yaml
 
 from core.carga import cargar
@@ -98,3 +99,18 @@ def test_las_claves_de_los_hitos_son_validas():
     for hito, patron in claves.items():
         assert hito in ids, f"claves_ley.yaml: {hito} no existe en ley.yaml"
         re.compile(patron)
+
+
+@pytest.mark.parametrize("fila, entra", [
+    ("Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2027. CD-30/26-PL EN GENERAL", True),
+    ("Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2027. Artículos 11 al 31. "
+     "CD-30/26-PL , Art. 11 , Art. 12 EN PARTICULAR", True),
+    ("Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2027. Artículos 40 y 41. "
+     "CD-30/26-PL , Art. 40 , Art. 41 EN PARTICULAR", False),
+    ("Presupuesto General de la Administración Nacional para el ejercicio fiscal del año 2026. CD-30/25-PL EN GENERAL", False),
+    ("Presupuestos Mínimos para la Protección de Glaciares. EN GENERAL", False),
+])
+def test_filtro_del_senado_toma_solo_las_votaciones_del_presupuesto_que_tocan_universidades(fila, entra):
+    fuente = next(f for f in al.vigia.leer_fuentes("ley") if f["id"] == "senado-votaciones")
+    pagina = f'<table><tr><td>{fila}</td><td><a href="/votaciones/detalleActa/9999">ver</a></td></tr></table>'
+    assert bool(al.vigia.novedades_de(fuente, pagina, set(), None)) is entra
