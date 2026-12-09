@@ -1,5 +1,5 @@
 # Lo escribe scripts/actualizar_ley.py (ADR 0036): última consulta de las fuentes y claves de los hitos cargados solos.
-consultado: '2026-12-08'
+consultado: '2026-12-09'
 avisados:
 - 0076c5361aa8aeb8
 - 0185f6b113b91108
@@ -109,6 +109,7 @@ avisados:
 - 2c5271bae1a4ae9c
 - 2d04086f43ecab6b
 - 2e1293558db23a0a
+- 2ec3a50e6eb91809
 - 2f6c40d1e949eb0f
 - 2f791fa492cc57a6
 - 2fafbe92aad9aaba
@@ -214,6 +215,7 @@ avisados:
 - 56f9f0eec9b5796c
 - 57f26457328ffbf7
 - 58181a1c066c776e
+- 58a760d10b7564b1
 - 58bd1debf6aa1e1c
 - 5901c3fb6fcb7efe
 - 5a0d2fdd465a162e
@@ -420,6 +422,7 @@ avisados:
 - abdf0529573d8ceb
 - abf6f1b394d261c0
 - ac1cfab0450c023c
+- ac4c20567454afed
 - ac4decc701348dae
 - ac94c3b2095cd762
 - ac9be6d3f498c5f0
@@ -430,6 +433,7 @@ avisados:
 - ae0249cf54674ee3
 - ae377385c4d09048
 - ae411de7c416ff95
+- ae62241fdd3a509b
 - ae848fbef2759d29
 - af2fa1878da5b31a
 - af7b377af7301e2d
@@ -460,6 +464,7 @@ avisados:
 - b8a74cdfa6c5d9ca
 - b8f0324808e5a64a
 - b902aaff7939a8f9
+- b93e8ce566525bc5
 - b9ad1ad58c1e8676
 - ba102867733f5e3a
 - ba9b89f55432e6ea
