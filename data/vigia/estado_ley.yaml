@@ -1,5 +1,5 @@
 # Lo escribe scripts/actualizar_ley.py (ADR 0036): última consulta de las fuentes y claves de los hitos cargados solos.
-consultado: '2026-12-11'
+consultado: '2026-12-12'
 avisados:
 - 00436e7471506a29
 - 0076c5361aa8aeb8
@@ -25,6 +25,7 @@ avisados:
 - 075235ede45387ef
 - 07e1413e84f28fbf
 - 081d80bf809ed0da
+- 086c694bc4d96ec0
 - 089c1d144a7d2e4b
 - 091c081de1df2dde
 - 0964c18761ba720b
@@ -69,6 +70,7 @@ avisados:
 - 17f49812bdec0c09
 - 180cfead95d86e53
 - 190b8ca19d18ecec
+- 192c91ad683a9b2f
 - 19994b60e11f06b3
 - 19a9526aaebb7617
 - 19c155a13cefd0c5
@@ -181,6 +183,7 @@ avisados:
 - 38ba3dd853344702
 - 390fa9f759b69a89
 - 3931daad50afac1d
+- 3970f01b215cc839
 - 39f06148a260331d
 - 3a4301213f7c7162
 - 3ad75285489e1c9c
@@ -197,6 +200,7 @@ avisados:
 - 3de04f8f3ae07ca2
 - 3e3fa2481fc9f9ca
 - 3f20b4d9235ddd59
+- 3f3132f5b807f9bb
 - 3f3a4bd9801de84f
 - 3f94d0f22430ce9c
 - 3f9f342bc8ffebf4
@@ -275,6 +279,7 @@ avisados:
 - 5432cd99464a4b49
 - 5505e13c4ee2e41e
 - 559f715cb67a266d
+- 55e3a5b07c12854c
 - 55ecfbd24f1277e3
 - 560cb3ab46aea0e8
 - 5646a6dbfb58321f
@@ -383,6 +388,7 @@ avisados:
 - 766c790af1868bbe
 - 77706427f5223bf2
 - 7802fcbbb6953e45
+- 78224e7c61872eaa
 - 78247272c98d33bf
 - 78a9243b869173dd
 - 792ee385ad0af7ad
@@ -434,6 +440,7 @@ avisados:
 - 83ebe6a2b88f9d0a
 - 8412c867161fc539
 - 84fc7ab897112a14
+- 85261fbd5a7bce9d
 - 855f0c61a8f0c8c4
 - 8579c8bae7e6e4a2
 - 8593be00157bc7a5
@@ -454,6 +461,7 @@ avisados:
 - 894524cb841734d3
 - 89585937339b1c9e
 - 899d38580193e58f
+- 89c164202becb711
 - 8a8db91d61bb1422
 - 8aa2e3be0e613aba
 - 8b766cfc584648b7
@@ -484,6 +492,7 @@ avisados:
 - 924a28a3bdec898c
 - 926abc12214e9e32
 - 9288ca14249b0085
+- 9291a8b7cf982d51
 - 92d2dca2aad73bf1
 - 92dfceee9f9f161e
 - 9309dde538067159
@@ -572,6 +581,7 @@ avisados:
 - ad2e7d1f46b54d97
 - ad452331580fa11e
 - ad46b0b17ebf9380
+- ad97f8d8184ae849
 - adeb2f76107596e0
 - ae0249cf54674ee3
 - ae377385c4d09048
@@ -701,6 +711,7 @@ avisados:
 - cf2e066cd9b0ddb1
 - cf6a8a9938453679
 - cf7aebd1728927e6
+- cf7eba3b7cd0c057
 - cff1cb59ccf59fda
 - cffb86dcb5fcb440
 - d14197b648969bc6
@@ -710,6 +721,7 @@ avisados:
 - d26add3f56ccf1d7
 - d326d73281a0b1e0
 - d32dee9b102447fd
+- d3b7f5a0b0380672
 - d3e6992afdb69c37
 - d4ae303126347c66
 - d4d2d91becb80b8e
@@ -726,6 +738,7 @@ avisados:
 - d874cbdf75261200
 - d9056127d1ea2cb5
 - d93f1ac16ab46521
+- d95051654ac78b68
 - d95bcaf9bd5d340e
 - d9e032230e86cbd8
 - da46a5240cd8c46f
