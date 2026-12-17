@@ -1,6 +1,7 @@
 # Lo escribe scripts/actualizar_ley.py (ADR 0036): última consulta de las fuentes y claves de los hitos cargados solos.
-consultado: '2026-12-16'
+consultado: '2026-12-17'
 avisados:
+- 0032b9ed835a295d
 - 00436e7471506a29
 - 0076c5361aa8aeb8
 - 00d2ec54b8a7734f
@@ -86,6 +87,7 @@ avisados:
 - 1a2a0f94e8816388
 - 1a54d6fab1e45ada
 - 1adae28908cf9682
+- 1b0304073f3cce15
 - 1b071d7cdc2b63de
 - 1b122a1e9a78b8a9
 - 1b28eb48b7a9ea9c
@@ -317,6 +319,7 @@ avisados:
 - 5bfafdb45d80b2ac
 - 5c0aef2e828be8cd
 - 5c2dba84dfcb6662
+- 5ca57cab6a0ccd6f
 - 5cf36f83bcc2f0ca
 - 5d825941426dc2a7
 - 5d8d13ad9a2e260b
@@ -849,6 +852,7 @@ avisados:
 - edd725d3f8a518fa
 - ee732285deeb20c9
 - ef31c5f0638e681f
+- f047635f23b1e01a
 - f05dbb1e45daccdf
 - f06a1bbfbb30b439
 - f0b3428f59bb2eab
