@@ -1,5 +1,5 @@
 # Lo escribe scripts/actualizar_ley.py (ADR 0036): última consulta de las fuentes y claves de los hitos cargados solos.
-consultado: '2026-12-21'
+consultado: '2026-12-22'
 avisados:
 - 002ed9b1811569ca
 - 0032b9ed835a295d
@@ -47,6 +47,7 @@ avisados:
 - 0c7dc8e8228100a0
 - 0c9b06104bc9be83
 - 0d30612dd8987830
+- 0d5da9d60c558828
 - 0d61e952cdbc9b96
 - 0d914af1ea857e15
 - 0df9e7e57b7b51f3
@@ -211,6 +212,7 @@ avisados:
 - 3a11059affeee3aa
 - 3a4301213f7c7162
 - 3ad75285489e1c9c
+- 3af5d5134a1335af
 - 3b164207080cf3d2
 - 3b37ddecf3a317d9
 - 3b4ecb51d5d83c75
@@ -284,6 +286,7 @@ avisados:
 - 4bf9b4c1a55834b1
 - 4ccfeeda2b894edd
 - 4d494cd99353038e
+- 4dbfb0a097a556eb
 - 4dc787234a63a3e8
 - 4dfca16ddbb72f1a
 - 4e7255d3fc4c0ece
@@ -390,6 +393,7 @@ avisados:
 - 6af891c7704714da
 - 6b34a89e8f8cac9d
 - 6c5c48b1593c11a0
+- 6c6a3d8425142da6
 - 6cf5b4981bbec204
 - 6d1a9e453cba7bf6
 - 6d84dcb3b5f45bef
@@ -418,6 +422,7 @@ avisados:
 - 73a2a75def0e8e3d
 - 73acb4f100bde3b1
 - 7450a57b6bd729da
+- 7452a9bcb1d3d2c0
 - 746e61f47e97ef31
 - 74be7093b4cc3476
 - 74cf680ec0acb80f
@@ -502,6 +507,7 @@ avisados:
 - 869e1f46d6ba69e7
 - 86fd76093e2854d2
 - 8704d11fa1b42f85
+- 8773ac3d08197bb1
 - 87aafd352cfb8f11
 - 882457751b0b0302
 - 8860304ae00679ab
@@ -522,6 +528,7 @@ avisados:
 - 8c5d3cb2bfcfb1ec
 - 8c62231e1f991aa4
 - 8c84b56681a208bf
+- 8c8d10c3f493c88c
 - 8d75effea62182f0
 - 8df27239ea9e3d06
 - 8e57789f2776faed
@@ -706,6 +713,7 @@ avisados:
 - bb9c378ba4107618
 - bbb257f748d53f2e
 - bbd4145403dce92c
+- bc3ad44b51de6eaa
 - bca6d62ca5d47c89
 - bd9b11d3cc39b035
 - bdd2fd2cfc2384bb
@@ -884,6 +892,7 @@ avisados:
 - ea9b6765394f60fa
 - eace495290b693d6
 - eb05b80c2f19bbc8
+- ebf9c7293fd5ef72
 - ec6626e32e9b7bf9
 - ecddcbbfc331e5f1
 - eceb40ac73ead078
